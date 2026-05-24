@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+.pytest_cache/
+.env
+venv/
+.env.*
+.idea/
+.vscode/
+*.swp
+
+# Python packaging
+build/
+dist/
+.eggs/
+*.egg-info/
+
+# SQLAlchemy / database
+*.db
+
+# OS files
+.DS_Store
+Thumbs.db
